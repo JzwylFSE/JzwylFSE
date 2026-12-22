@@ -1,17 +1,19 @@
 <div align="center">
+  <a href="https://jahswillcloud.vercel.app">
+    <img src="./assets/banner.png" alt="Jah'swill Simeon — Cloud & DevOps Engineer" width="100%" />
+  </a>
 
-# JAH'SWILL SIMEON
+  <p>
+    <em>Designing fail-closed Microsoft Azure networks, hardened multi-tier Docker stacks, and automated CI/CD rollback pipelines.</em>
+  </p>
 
-**Cloud & DevOps Engineer • Software Engineer**
-
-*Designing fail-closed Microsoft Azure networks, hardened multi-tier Docker stacks, and automated CI/CD rollback pipelines.*
-
-[Portfolio](https://jahswillcloud.vercel.app) •
-[Resume](https://jahswillcloud.vercel.app/resume) •
-[LinkedIn](https://www.linkedin.com/in/jahswill-simeon/) •
-[X](https://x.com/jahswill_dev) •
-[Email](mailto:jahswillsimeon@gmail.com)
-
+  <p>
+    <a href="https://jahswillcloud.vercel.app"><strong>Portfolio</strong></a> &nbsp;•&nbsp;
+    <a href="https://jahswillcloud.vercel.app/resume"><strong>Resume</strong></a> &nbsp;•&nbsp;
+    <a href="https://www.linkedin.com/in/jahswill-simeon/"><strong>LinkedIn</strong></a> &nbsp;•&nbsp;
+    <a href="https://x.com/jahswill_dev"><strong>X</strong></a> &nbsp;•&nbsp;
+    <a href="mailto:jahswillsimeon@gmail.com"><strong>Email</strong></a>
+  </p>
 </div>
 
 ---
@@ -42,8 +44,8 @@ spec:
 
 | System | Architecture | Verified Outcomes | Links |
 | :--- | :--- | :--- | :--- |
-| **FormFlow 3-Tier CI/CD** | Dual-network Docker Compose (`nginx:alpine` → non-root `node:22-alpine` → internal-only `postgres:15-alpine`) + GitHub Actions SSH pipeline | **19s** `workflow_dispatch` rollback · Zero `:latest` (`v1.0.<RUN>-<SHA>`) · Port 80-only ingress · **36h+** DB uptime | [Repo](https://github.com/WeAreCloudEngineers/formflow-3tier-cicd) · [Case Study](https://jahswillcloud.vercel.app/projects/formflow-3tier-cicd) |
-| **RouteWell Azure VNet** | 3-tier Azure VNet (`10.10.0.0/16`) carved into `/27` Web, `/26` App (2× growth), and `/28` DB subnets via Bash + Azure CLI + `cloud-init` | **11-rule** fail-closed NSG matrix overriding `AllowVNetInBound` · Zero public App/DB IPs · Automated `verify.sh` checks | [Repo](https://github.com/WeAreCloudEngineers/routewell-azure-network-infrastructure) · [Case Study](https://jahswillcloud.vercel.app/projects/routewell-azure-network-infrastructure) |
+| **FormFlow 3-Tier CI/CD** | Dual-network Docker Compose (`nginx:alpine` → non-root `node:22-alpine` → internal-only `postgres:15-alpine`) + GitHub Actions SSH pipeline | **19s** `workflow_dispatch` rollback · Zero `:latest` (`v1.0.<RUN>-<SHA>`) · Port 80-only ingress · **36h+** DB uptime | [Repo](https://github.com/WeAreCloudEngineers/formflow-3tier-cicd) · [Case](https://jahswillcloud.vercel.app/projects/formflow-3tier-cicd) |
+| **RouteWell Azure VNet** | 3-tier Azure VNet (`10.10.0.0/16`) carved into `/27` Web, `/26` App (2× growth), and `/28` DB subnets via Bash + Azure CLI + `cloud-init` | **11-rule** fail-closed NSG matrix overriding `AllowVNetInBound` · Zero public App/DB IPs · Automated `verify.sh` checks | [Repo](https://github.com/WeAreCloudEngineers/routewell-azure-network-infrastructure) · [Case](https://jahswillcloud.vercel.app/projects/routewell-azure-network-infrastructure) |
 | **Jah'swill Cloud** | Architecture-first Cloud/DevOps portfolio built with Next.js 16, TypeScript, and Tailwind v4 | Tier control matrices · Fault-injection postmortems · Inline PDF resume viewer · Keyboard navigation | [Repo](https://github.com/JzwylFSE/jahswillcloud) · [Live](https://jahswillcloud.vercel.app) |
 
 ---
